@@ -1,0 +1,1163 @@
+  ├───Snapshot
+│   │   ├───Temp
+│   │   │   └───WsveProjectBackup
+│   │   ├───Upload
+│   │   ├───User Media
+│   │   │   └───Favourite
+│   │   └───Voiceover
+│   └───XuanZhi9
+│       ├───Applications
+│       │   ├───ldsdk
+│       │   └───ld_launcher
+│       ├───Misc
+│       └───Pictures
+│           └───Screenshots
+├───Downloads
+│   ├───app_default_26_06_17_16_28_42
+│   │   └───app_default_26_06_17_16_28_42
+│   │       ├───app_default_26_06_17_16_28_42
+│   │       │   └───src
+│   │       │       ├───components
+│   │       │       ├───config
+│   │       │       ├───screens
+│   │       │       └───theme
+│   │       └───src
+│   │           ├───components
+│   │           ├───config
+│   │           ├───screens
+│   │           └───theme
+│   ├───app_default_26_06_20_12_50_37
+│   │   └───app_default_26_06_20_12_50_37
+│   │       ├───css
+│   │       ├───js
+│   │       └───python
+│   ├───app_default_26_06_20_13_01_36
+│   │   └───app_default_26_06_20_13_01_36
+│   │       ├───css
+│   │       ├───js
+│   │       └───python
+│   ├───Binance Signal Website Development_files
+│   ├───binance-trading-bot-master
+│   │   └───binance-trading-bot-master
+│   │       ├───.github
+│   │       │   ├───ISSUE_TEMPLATE
+│   │       │   └───workflows
+│   │       ├───.husky
+│   │       ├───.vscode
+│   │       ├───app
+│   │       │   ├───binance
+│   │       │   │   └───__tests__
+│   │       │   ├───cronjob
+│   │       │   │   ├───alive
+│   │       │   │   │   └───__tests__
+│   │       │   │   │       └───fixtures
+│   │       │   │   ├───trailingTrade
+│   │       │   │   │   ├───step
+│   │       │   │   │   │   └───__tests__
+│   │       │   │   │   │       └───fixtures
+│   │       │   │   │   └───__tests__
+│   │       │   │   ├───trailingTradeHelper
+│   │       │   │   │   └───__tests__
+│   │       │   │   │       └───fixtures
+│   │       │   │   ├───trailingTradeIndicator
+│   │       │   │   │   ├───step
+│   │       │   │   │   │   └───__tests__
+│   │       │   │   │   │       └───fixtures
+│   │       │   │   │   └───__tests__
+│   │       │   │   └───__tests__
+│   │       │   ├───frontend
+│   │       │   │   ├───local-tunnel
+│   │       │   │   │   └───__tests__
+│   │       │   │   ├───webserver
+│   │       │   │   │   ├───handlers
+│   │       │   │   │   │   └───__tests__
+│   │       │   │   │   └───__tests__
+│   │       │   │   └───websocket
+│   │       │   │       ├───handlers
+│   │       │   │       │   └───__tests__
+│   │       │   │       │       └───fixtures
+│   │       │   │       └───__tests__
+│   │       │   ├───helpers
+│   │       │   │   └───__tests__
+│   │       │   ├───scripts
+│   │       │   └───__tests__
+│   │       │       └───fixtures
+│   │       ├───config
+│   │       ├───image-files
+│   │       │   └───usr
+│   │       │       └───local
+│   │       │           └───bin
+│   │       ├───migrations
+│   │       ├───public
+│   │       │   ├───css
+│   │       │   │   ├───fontawesome
+│   │       │   │   └───webfonts
+│   │       │   ├───data
+│   │       │   ├───dist
+│   │       │   ├───img
+│   │       │   └───js
+│   │       ├───redis
+│   │       ├───scripts
+│   │       ├───tradingview
+│   │       │   └───tradingview_ta
+│   │       ├───__mocks__
+│   │       └───__tests__
+│   ├───Bitcoin Private Key Finder - BTC Hunter
+│   │   ├───Android mobile version
+│   │   └───Desctop version
+│   ├───cgminer-gekko-all-usb-8c579bb
+│   │   └───cgminer-gekko-all-usb
+│   ├───custom
+│   ├───exiftool-13.57_64
+│   │   └───exiftool_files
+│   │       └───lib
+│   │           ├───Archive
+│   │           │   └───Zip
+│   │           ├───auto
+│   │           │   ├───B
+│   │           │   ├───Compress
+│   │           │   │   └───Raw
+│   │           │   │       ├───Bzip2
+│   │           │   │       ├───Lzma
+│   │           │   │       └───Zlib
+│   │           │   ├───CryptX
+│   │           │   ├───Cwd
+│   │           │   ├───Data
+│   │           │   │   └───Dumper
+│   │           │   ├───Digest
+│   │           │   │   ├───MD5
+│   │           │   │   └───SHA
+│   │           │   ├───Encode
+│   │           │   ├───Fcntl
+│   │           │   ├───File
+│   │           │   │   └───Glob
+│   │           │   ├───IO
+│   │           │   │   └───Compress
+│   │           │   │       └───Brotli
+│   │           │   ├───List
+│   │           │   │   └───Util
+│   │           │   ├───Math
+│   │           │   │   └───BigInt
+│   │           │   │       ├───FastCalc
+│   │           │   │       └───GMP
+│   │           │   ├───MIME
+│   │           │   │   └───Base64
+│   │           │   ├───mro
+│   │           │   ├───PerlIO
+│   │           │   │   └───scalar
+│   │           │   ├───POSIX
+│   │           │   ├───re
+│   │           │   ├───Socket
+│   │           │   ├───Storable
+│   │           │   ├───Time
+│   │           │   │   ├───HiRes
+│   │           │   │   └───Piece
+│   │           │   ├───Unicode
+│   │           │   │   └───LineBreak
+│   │           │   ├───Win32
+│   │           │   │   ├───API
+│   │           │   │   └───FindFile
+│   │           │   └───Win32API
+│   │           │       └───File
+│   │           ├───B
+│   │           ├───Class
+│   │           ├───Compress
+│   │           │   └───Raw
+│   │           ├───CPAN
+│   │           ├───Data
+│   │           ├───Digest
+│   │           │   └───Perl
+│   │           ├───Encode
+│   │           │   └───MIME
+│   │           ├───Exporter
+│   │           ├───ExtUtils
+│   │           │   └───Command
+│   │           ├───File
+│   │           │   ├───HomeDir
+│   │           │   │   └───Darwin
+│   │           │   └───Spec
+│   │           ├───Image
+│   │           │   └───ExifTool
+│   │           │       ├───Charset
+│   │           │       └───Lang
+│   │           ├───IO
+│   │           │   ├───Compress
+│   │           │   │   ├───Adapter
+│   │           │   │   ├───Base
+│   │           │   │   ├───Gzip
+│   │           │   │   └───Zlib
+│   │           │   ├───Socket
+│   │           │   └───Uncompress
+│   │           │       └───Adapter
+│   │           ├───List
+│   │           ├───Math
+│   │           │   ├───BigFloat
+│   │           │   └───BigInt
+│   │           ├───MIME
+│   │           │   └───Charset
+│   │           ├───overload
+│   │           ├───PerlIO
+│   │           ├───Portable
+│   │           ├───Scalar
+│   │           ├───TAP
+│   │           │   ├───Formatter
+│   │           │   │   ├───Console
+│   │           │   │   └───File
+│   │           │   ├───Harness
+│   │           │   └───Parser
+│   │           │       ├───Iterator
+│   │           │       ├───Result
+│   │           │       ├───Scheduler
+│   │           │       ├───SourceHandler
+│   │           │       └───YAMLish
+│   │           ├───Term
+│   │           ├───Test
+│   │           │   ├───Builder
+│   │           │   │   ├───IO
+│   │           │   │   └───Tester
+│   │           │   ├───Tester
+│   │           │   └───use
+│   │           ├───Text
+│   │           ├───Tie
+│   │           ├───Time
+│   │           ├───Unicode
+│   │           │   └───LineBreak
+│   │           ├───warnings
+│   │           ├───Win32
+│   │           │   └───API
+│   │           └───Win32API
+│   │               └───File
+│   ├───Far.Cry.3.Deluxe.Edition.v1.05
+│   │   ├───Far.Cry.3.Deluxe.Edition.v1.05
+│   │   │   ├───bin
+│   │   │   │   ├───pb
+│   │   │   │   │   ├───dll
+│   │   │   │   │   └───htm
+│   │   │   │   └───Resources
+│   │   │   │       ├───de
+│   │   │   │       ├───es
+│   │   │   │       ├───fr
+│   │   │   │       ├───it
+│   │   │   │       ├───nl
+│   │   │   │       ├───uk
+│   │   │   │       └───us
+│   │   │   ├───data_win32
+│   │   │   │   └───worlds
+│   │   │   │       ├───downloadcontent
+│   │   │   │       │   └───mp_dlc1
+│   │   │   │       ├───fc3_main
+│   │   │   │       └───multicommon
+│   │   │   └───Support
+│   │   │       ├───Manual
+│   │   │       └───Readme
+│   │   └───_Redist
+│   ├───GTA-V-Launcher-master
+│   │   └───GTA-V-Launcher-master
+│   │       └───GTA-V-Launcher
+│   │           ├───images
+│   │           ├───include
+│   │           │   └───openssl
+│   │           ├───lib
+│   │           │   └───openssl
+│   │           ├───other
+│   │           ├───src
+│   │           ├───third-party
+│   │           └───translates
+│   │               └───flags
+│   ├───HackBot-mod2
+│   │   └───HackBot-mod2
+│   ├───igi-2-covert-strike-single-player-demo
+│   ├───Illuminati Pyramid Eye – Royalty-Free Vector _ VectorStock_files
+│   ├───infinity-ai-hub
+│   │   └───infinity-ai-hub
+│   ├───infinity-ai-hub-library
+│   │   └───infinity-ai-hub-library
+│   │       └───src
+│   │           ├───components
+│   │           ├───demo
+│   │           └───lib
+│   ├───New folder
+│   ├───New folder (2)
+│   ├───NMX Unlocked Trading Dashboard_files
+│   ├───nr moon
+│   ├───script-hook-v-1-0-3788-0
+│   │   └───bin
+│   ├───SETUP_FILE_(PASS_KEY=6789))
+│   ├───SETUP_FILE_(PASS_KEY=9095))
+│   ├───stitch_m_store_ecommerce_platform
+│   │   └───stitch_m_store_ecommerce_platform
+│   │       ├───e_commerce_precision
+│   │       ├───m_store_admin_dashboard
+│   │       ├───m_store_admin_login
+│   │       ├───m_store_home
+│   │       ├───m_store_login
+│   │       └───m_store_luxury_e_commerce_admin_portal
+│   ├───stitch_m_store_ecommerce_platform (1)
+│   │   └───stitch_m_store_ecommerce_platform
+│   │       ├───e_commerce_precision
+│   │       ├───m_store_admin_dashboard
+│   │       ├───m_store_admin_login
+│   │       ├───m_store_home
+│   │       ├───m_store_login
+│   │       └───m_store_luxury_e_commerce_admin_portal
+│   ├───Telegram Desktop
+│   ├───Virlix-AI-Project_20260617_180138_159790
+│   │   └───Virlix-AI
+│   │       ├───css
+│   │       ├───js
+│   │       └───pages
+│   └───WavesAudio.MaxxAudioProforDell2019_fh4rh281wavaa!App
+├───Favorites
+│   └───Links
+├───Links
+├───Music
+├───node_modules
+│   ├───.bin
+│   ├───@cypress
+│   │   ├───request
+│   │   │   ├───lib
+│   │   │   └───node_modules
+│   │   │       ├───mime-db
+│   │   │       ├───mime-types
+│   │   │       └───qs
+│   │   │           ├───.github
+│   │   │           ├───dist
+│   │   │           ├───lib
+│   │   │           └───test
+│   │   └───request-promise
+│   │       ├───.circleci
+│   │       ├───lib
+│   │       └───node_modules
+│   │           └───tough-cookie
+│   │               └───lib
+│   ├───@google
+│   │   └───genai
+│   │       ├───dist
+│   │       │   ├───node
+│   │       │   ├───tokenizer
+│   │       │   ├───vertex_internal
+│   │       │   └───web
+│   │       ├───node
+│   │       └───web
+│   ├───@protobufjs
+│   │   ├───aspromise
+│   │   │   └───tests
+│   │   ├───base64
+│   │   │   └───tests
+│   │   ├───codegen
+│   │   │   └───tests
+│   │   ├───eventemitter
+│   │   │   └───tests
+│   │   ├───fetch
+│   │   │   ├───tests
+│   │   │   │   └───data
+│   │   │   └───util
+│   │   ├───float
+│   │   │   ├───bench
+│   │   │   └───tests
+│   │   ├───inquire
+│   │   │   └───tests
+│   │   │       └───data
+│   │   ├───path
+│   │   │   └───tests
+│   │   ├───pool
+│   │   │   └───tests
+│   │   └───utf8
+│   │       └───tests
+│   │           └───data
+│   ├───@types
+│   │   ├───node
+│   │   │   ├───assert
+│   │   │   ├───compatibility
+│   │   │   ├───dns
+│   │   │   ├───fs
+│   │   │   ├───inspector
+│   │   │   ├───path
+│   │   │   ├───readline
+│   │   │   ├───stream
+│   │   │   ├───test
+│   │   │   ├───timers
+│   │   │   ├───ts5.6
+│   │   │   │   └───compatibility
+│   │   │   ├───ts5.7
+│   │   │   │   └───compatibility
+│   │   │   ├───util
+│   │   │   ├───web-globals
+│   │   │   └───zlib
+│   │   └───retry
+│   ├───accepts
+│   ├───agent-base
+│   │   ├───dist
+│   │   │   └───src
+│   │   └───src
+│   ├───ajv
+│   │   ├───dist
+│   │   ├───lib
+│   │   │   ├───compile
+│   │   │   ├───dot
+│   │   │   ├───dotjs
+│   │   │   └───refs
+│   │   └───scripts
+│   ├───append-field
+│   │   ├───lib
+│   │   └───test
+│   ├───array-buffer-byte-length
+│   │   ├───.github
+│   │   └───test
+│   ├───array.prototype.findindex
+│   │   ├───.github
+│   │   └───test
+│   ├───arraybuffer.prototype.slice
+│   │   └───test
+│   ├───asn1
+│   │   └───lib
+│   │       └───ber
+│   ├───assert-plus
+│   ├───async-function
+│   │   ├───.github
+│   │   └───test
+│   ├───asynckit
+│   │   └───lib
+│   ├───available-typed-arrays
+│   │   ├───.github
+│   │   └───test
+│   ├───aws-sign2
+│   ├───aws4
+│   ├───axios
+│   │   ├───dist
+│   │   │   ├───browser
+│   │   │   ├───esm
+│   │   │   └───node
+│   │   └───lib
+│   │       ├───adapters
+│   │       ├───cancel
+│   │       ├───core
+│   │       ├───defaults
+│   │       ├───env
+│   │       │   └───classes
+│   │       ├───helpers
+│   │       └───platform
+│   │           ├───browser
+│   │           │   └───classes
+│   │           ├───common
+│   │           └───node
+│   │               └───classes
+│   ├───base64-js
+│   ├───bcrypt-pbkdf
+│   ├───bignumber.js
+│   │   └───doc
+│   ├───bl
+│   │   └───test
+│   ├───bluebird
+│   │   └───js
+│   │       ├───browser
+│   │       └───release
+│   ├───body-parser
+│   │   └───lib
+│   │       └───types
+│   ├───buffer-equal-constant-time
+│   ├───buffer-from
+│   ├───busboy
+│   │   ├───.github
+│   │   │   └───workflows
+│   │   ├───bench
+│   │   ├───lib
+│   │   │   └───types
+│   │   └───test
+│   ├───bytes
+│   ├───call-bind
+│   │   ├───.github
+│   │   └───test
+│   ├───call-bind-apply-helpers
+│   │   ├───.github
+│   │   └───test
+│   ├───call-bound
+│   │   ├───.github
+│   │   └───test
+│   ├───caseless
+│   ├───combined-stream
+│   │   └───lib
+│   ├───concat-stream
+│   │   └───node_modules
+│   │       └───readable-stream
+│   │           └───lib
+│   │               └───internal
+│   │                   └───streams
+│   ├───content-disposition
+│   ├───content-type
+│   ├───cookie
+│   ├───cookie-signature
+│   ├───core-util-is
+│   │   └───lib
+│   ├───dashdash
+│   │   ├───etc
+│   │   └───lib
+│   ├───data-uri-to-buffer
+│   │   ├───dist
+│   │   └───src
+│   ├───data-view-buffer
+│   │   ├───.github
+│   │   └───test
+│   ├───data-view-byte-length
+│   │   ├───.github
+│   │   └───test
+│   ├───data-view-byte-offset
+│   │   ├───.github
+│   │   └───test
+│   ├───debug
+│   │   └───src
+│   ├───define-data-property
+│   │   ├───.github
+│   │   └───test
+│   ├───define-properties
+│   │   └───.github
+│   ├───delayed-stream
+│   │   └───lib
+│   ├───depd
+│   │   └───lib
+│   │       └───browser
+│   ├───dotenv
+│   │   ├───lib
+│   │   └───skills
+│   │       ├───dotenv
+│   │       └───dotenvx
+│   ├───dunder-proto
+│   │   ├───.github
+│   │   └───test
+│   ├───ecc-jsbn
+│   │   └───lib
+│   ├───ecdsa-sig-formatter
+│   │   └───src
+│   ├───ee-first
+│   ├───encodeurl
+│   ├───end-of-stream
+│   ├───es-abstract
+│   │   ├───2015
+│   │   │   └───tables
+│   │   ├───2016
+│   │   │   └───tables
+│   │   ├───2017
+│   │   │   └───tables
+│   │   ├───2018
+│   │   │   └───tables
+│   │   ├───2019
+│   │   │   └───tables
+│   │   ├───2020
+│   │   │   ├───BigInt
+│   │   │   ├───Number
+│   │   │   └───tables
+│   │   ├───2021
+│   │   │   ├───BigInt
+│   │   │   ├───Number
+│   │   │   └───tables
+│   │   ├───2022
+│   │   │   ├───BigInt
+│   │   │   ├───Number
+│   │   │   └───tables
+│   │   ├───2023
+│   │   │   ├───BigInt
+│   │   │   ├───Number
+│   │   │   └───tables
+│   │   ├───2024
+│   │   │   ├───BigInt
+│   │   │   ├───Number
+│   │   │   └───tables
+│   │   ├───2025
+│   │   │   ├───BigInt
+│   │   │   ├───Number
+│   │   │   └───tables
+│   │   ├───5
+│   │   ├───helpers
+│   │   │   └───records
+│   │   └───operations
+│   ├───es-define-property
+│   │   ├───.github
+│   │   └───test
+│   ├───es-errors
+│   │   ├───.github
+│   │   └───test
+│   ├───es-object-atoms
+│   │   ├───.github
+│   │   └───test
+│   ├───es-set-tostringtag
+│   │   └───test
+│   ├───es-shim-unscopables
+│   │   ├───.github
+│   │   └───test
+│   ├───es-to-primitive
+│   │   ├───.github
+│   │   ├───helpers
+│   │   └───test
+│   ├───escape-html
+│   ├───etag
+│   ├───eventemitter3
+│   │   └───umd
+│   ├───express
+│   │   └───lib
+│   ├───extend
+│   ├───extsprintf
+│   │   └───lib
+│   ├───fast-deep-equal
+│   │   └───es6
+│   ├───fast-json-stable-stringify
+│   │   ├───.github
+│   │   ├───benchmark
+│   │   ├───example
+│   │   └───test
+│   ├───fetch-blob
+│   ├───file-type
+│   ├───finalhandler
+│   ├───follow-redirects
+│   ├───for-each
+│   │   ├───.github
+│   │   └───test
+│   ├───forever-agent
+│   ├───form-data
+│   │   ├───lib
+│   │   └───node_modules
+│   │       ├───mime-db
+│   │       └───mime-types
+│   ├───formdata-polyfill
+│   ├───forwarded
+│   ├───fresh
+│   ├───function-bind
+│   │   ├───.github
+│   │   └───test
+│   ├───function.prototype.name
+│   │   ├───.github
+│   │   ├───helpers
+│   │   └───test
+│   ├───functions-have-names
+│   │   ├───.github
+│   │   └───test
+│   ├───gaxios
+│   │   ├───build
+│   │   │   ├───cjs
+│   │   │   │   ├───browser-test
+│   │   │   │   ├───src
+│   │   │   │   ├───system-test
+│   │   │   │   └───test
+│   │   │   └───esm
+│   │   │       ├───browser-test
+│   │   │       ├───src
+│   │   │       ├───system-test
+│   │   │       └───test
+│   │   └───node_modules
+│   │       ├───agent-base
+│   │       │   └───dist
+│   │       └───https-proxy-agent
+│   │           └───dist
+│   ├───gcp-metadata
+│   │   └───build
+│   │       └───src
+│   ├───generator-function
+│   │   ├───.github
+│   │   └───test
+│   ├───get-intrinsic
+│   │   ├───.github
+│   │   └───test
+│   ├───get-proto
+│   │   ├───.github
+│   │   └───test
+│   ├───get-symbol-description
+│   │   ├───.github
+│   │   └───test
+│   ├───getpass
+│   │   └───lib
+│   ├───globalthis
+│   │   └───test
+│   ├───google-auth-library
+│   │   └───build
+│   │       └───src
+│   │           ├───auth
+│   │           ├───crypto
+│   │           │   ├───browser
+│   │           │   └───node
+│   │           └───gtoken
+│   ├───google-logging-utils
+│   │   └───build
+│   │       └───src
+│   ├───gopd
+│   │   ├───.github
+│   │   └───test
+│   ├───har-schema
+│   │   └───lib
+│   ├───har-validator
+│   │   └───lib
+│   ├───has-bigints
+│   │   ├───.github
+│   │   └───test
+│   ├───has-property-descriptors
+│   │   ├───.github
+│   │   └───test
+│   ├───has-proto
+│   │   ├───.github
+│   │   └───test
+│   ├───has-symbols
+│   │   ├───.github
+│   │   └───test
+│   │       └───shams
+│   ├───has-tostringtag
+│   │   ├───.github
+│   │   └───test
+│   │       └───shams
+│   ├───hasown
+│   │   └───.github
+│   ├───http-errors
+│   ├───http-signature
+│   │   └───lib
+│   ├───https-proxy-agent
+│   │   └───dist
+│   ├───iconv-lite
+│   │   ├───encodings
+│   │   │   └───tables
+│   │   ├───lib
+│   │   │   └───helpers
+│   │   └───types
+│   ├───inherits
+│   ├───internal-slot
+│   │   ├───.github
+│   │   └───test
+│   ├───ipaddr.js
+│   │   └───lib
+│   ├───is-array-buffer
+│   │   ├───.github
+│   │   └───test
+│   ├───is-async-function
+│   │   └───test
+│   ├───is-bigint
+│   │   ├───.github
+│   │   └───test
+│   ├───is-boolean-object
+│   │   ├───.github
+│   │   └───test
+│   ├───is-callable
+│   │   ├───.github
+│   │   └───test
+│   ├───is-data-view
+│   │   ├───.github
+│   │   └───test
+│   ├───is-date-object
+│   │   ├───.github
+│   │   └───test
+│   ├───is-finalizationregistry
+│   │   ├───.github
+│   │   └───test
+│   ├───is-generator-function
+│   │   └───test
+│   ├───is-map
+│   │   ├───.github
+│   │   └───test
+│   ├───is-negative-zero
+│   │   ├───.github
+│   │   └───test
+│   ├───is-number-object
+│   │   ├───.github
+│   │   └───test
+│   ├───is-promise
+│   ├───is-regex
+│   │   └───test
+│   ├───is-set
+│   │   ├───.github
+│   │   └───test
+│   ├───is-shared-array-buffer
+│   │   ├───.github
+│   │   └───test
+│   ├───is-string
+│   │   ├───.github
+│   │   └───test
+│   ├───is-symbol
+│   │   ├───.github
+│   │   └───test
+│   ├───is-typed-array
+│   │   ├───.github
+│   │   └───test
+│   ├───is-typedarray
+│   ├───is-weakmap
+│   │   ├───.github
+│   │   └───test
+│   ├───is-weakref
+│   │   ├───.github
+│   │   └───test
+│   ├───is-weakset
+│   │   ├───.github
+│   │   └───test
+│   ├───isarray
+│   ├───isstream
+│   ├───jsbn
+│   ├───json-bigint
+│   │   └───lib
+│   ├───json-schema
+│   │   └───lib
+│   ├───json-schema-traverse
+│   │   └───spec
+│   │       └───fixtures
+│   ├───json-stringify-safe
+│   │   └───test
+│   ├───jsprim
+│   │   └───lib
+│   ├───jwa
+│   ├───jws
+│   │   └───lib
+│   ├───lodash
+│   │   └───fp
+│   ├───long
+│   │   └───umd
+│   ├───math-intrinsics
+│   │   ├───.github
+│   │   ├───constants
+│   │   └───test
+│   ├───media-typer
+│   ├───merge-descriptors
+│   ├───mime
+│   │   └───src
+│   ├───mime-db
+│   ├───mime-types
+│   ├───ms
+│   ├───multer
+│   │   ├───lib
+│   │   ├───node_modules
+│   │   │   ├───media-typer
+│   │   │   ├───mime-db
+│   │   │   ├───mime-types
+│   │   │   └───type-is
+│   │   └───storage
+│   ├───negotiator
+│   │   └───lib
+│   ├───node-domexception
+│   │   └───.history
+│   ├───node-fetch
+│   │   ├───@types
+│   │   └───src
+│   │       ├───errors
+│   │       └───utils
+│   ├───node-telegram-bot-api
+│   │   ├───.github
+│   │   ├───doc
+│   │   ├───lib
+│   │   ├───node_modules
+│   │   │   └───debug
+│   │   │       └───src
+│   │   └───src
+│   ├───oauth-sign
+│   ├───object-inspect
+│   │   ├───.github
+│   │   ├───example
+│   │   └───test
+│   │       └───browser
+│   ├───object-keys
+│   │   └───test
+│   ├───object.assign
+│   │   ├───.github
+│   │   ├───dist
+│   │   └───test
+│   ├───on-finished
+│   ├───once
+│   ├───own-keys
+│   │   ├───.github
+│   │   └───test
+│   ├───p-retry
+│   ├───parseurl
+│   ├───path-to-regexp
+│   │   └───dist
+│   ├───performance-now
+│   │   ├───lib
+│   │   ├───src
+│   │   └───test
+│   │       └───scripts
+│   ├───possible-typed-array-names
+│   │   ├───.github
+│   │   └───test
+│   ├───process-nextick-args
+│   ├───protobufjs
+│   │   ├───dist
+│   │   │   ├───light
+│   │   │   └───minimal
+│   │   ├───ext
+│   │   │   ├───debug
+│   │   │   └───descriptor
+│   │   ├───google
+│   │   │   ├───api
+│   │   │   └───protobuf
+│   │   ├───scripts
+│   │   └───src
+│   │       ├───rpc
+│   │       └───util
+│   ├───proxy-addr
+│   ├───proxy-from-env
+│   ├───psl
+│   │   ├───data
+│   │   ├───dist
+│   │   └───types
+│   ├───pump
+│   ├───punycode
+│   ├───qs
+│   │   ├───.github
+│   │   ├───dist
+│   │   ├───lib
+│   │   └───test
+│   ├───querystringify
+│   ├───range-parser
+│   ├───raw-body
+│   ├───readable-stream
+│   │   ├───doc
+│   │   │   └───wg-meetings
+│   │   ├───lib
+│   │   │   └───internal
+│   │   │       └───streams
+│   │   └───node_modules
+│   │       └───safe-buffer
+│   ├───reflect.getprototypeof
+│   │   └───test
+│   ├───regexp.prototype.flags
+│   │   └───test
+│   ├───request
+│   │   ├───lib
+│   │   └───node_modules
+│   │       ├───.bin
+│   │       ├───form-data
+│   │       │   └───lib
+│   │       ├───http-signature
+│   │       │   └───lib
+│   │       ├───jsprim
+│   │       │   └───lib
+│   │       ├───mime-db
+│   │       ├───mime-types
+│   │       ├───qs
+│   │       │   ├───.github
+│   │       │   ├───dist
+│   │       │   ├───lib
+│   │       │   └───test
+│   │       ├───tough-cookie
+│   │       │   └───lib
+│   │       └───uuid
+│   │           ├───bin
+│   │           └───lib
+│   ├───request-promise-core
+│   │   ├───configure
+│   │   └───lib
+│   ├───requires-port
+│   ├───retry
+│   │   ├───example
+│   │   └───lib
+│   ├───router
+│   │   └───lib
+│   ├───safe-array-concat
+│   │   ├───.github
+│   │   ├───node_modules
+│   │   │   └───isarray
+│   │   └───test
+│   ├───safe-buffer
+│   ├───safe-push-apply
+│   │   ├───.github
+│   │   ├───node_modules
+│   │   │   └───isarray
+│   │   └───test
+│   ├───safe-regex-test
+│   │   ├───.github
+│   │   └───test
+│   ├───safer-buffer
+│   ├───send
+│   ├───serve-static
+│   ├───set-function-length
+│   │   └───.github
+│   ├───set-function-name
+│   │   └───.github
+│   ├───set-proto
+│   │   ├───.github
+│   │   └───test
+│   ├───setprototypeof
+│   │   └───test
+│   ├───side-channel
+│   │   ├───.github
+│   │   └───test
+│   ├───side-channel-list
+│   │   ├───.github
+│   │   └───test
+│   ├───side-channel-map
+│   │   ├───.github
+│   │   └───test
+│   ├───side-channel-weakmap
+│   │   ├───.github
+│   │   └───test
+│   ├───sshpk
+│   │   ├───bin
+│   │   ├───lib
+│   │   │   └───formats
+│   │   └───man
+│   │       └───man1
+│   ├───statuses
+│   ├───stealthy-require
+│   │   └───lib
+│   ├───stop-iteration-iterator
+│   │   ├───.github
+│   │   └───test
+│   ├───streamsearch
+│   │   ├───.github
+│   │   │   └───workflows
+│   │   ├───lib
+│   │   └───test
+│   ├───string.prototype.trim
+│   │   └───test
+│   ├───string.prototype.trimend
+│   │   └───test
+│   ├───string.prototype.trimstart
+│   │   └───test
+│   ├───string_decoder
+│   │   ├───lib
+│   │   └───node_modules
+│   │       └───safe-buffer
+│   ├───tldts
+│   │   ├───bin
+│   │   ├───dist
+│   │   │   ├───cjs
+│   │   │   │   └───src
+│   │   │   │       └───data
+│   │   │   ├───es6
+│   │   │   │   └───src
+│   │   │   │       └───data
+│   │   │   └───types
+│   │   │       └───src
+│   │   │           └───data
+│   │   └───src
+│   │       └───data
+│   ├───tldts-core
+│   │   ├───dist
+│   │   │   ├───cjs
+│   │   │   │   └───src
+│   │   │   │       └───lookup
+│   │   │   ├───es6
+│   │   │   │   └───src
+│   │   │   │       └───lookup
+│   │   │   └───types
+│   │   │       └───src
+│   │   │           └───lookup
+│   │   └───src
+│   │       └───lookup
+│   ├───toidentifier
+│   ├───tough-cookie
+│   │   └───dist
+│   │       └───cookie
+│   ├───tunnel-agent
+│   ├───tweetnacl
+│   ├───type-is
+│   ├───typed-array-buffer
+│   │   ├───.github
+│   │   └───test
+│   ├───typed-array-byte-length
+│   │   ├───.github
+│   │   └───test
+│   ├───typed-array-byte-offset
+│   │   ├───.github
+│   │   └───test
+│   ├───typed-array-length
+│   │   ├───.github
+│   │   └───test
+│   ├───typedarray
+│   │   ├───example
+│   │   └───test
+│   │       └───server
+│   ├───unbox-primitive
+│   │   ├───.github
+│   │   └───test
+│   ├───undici-types
+│   ├───universalify
+│   ├───unpipe
+│   ├───uri-js
+│   │   └───dist
+│   │       ├───es5
+│   │       └───esnext
+│   │           └───schemes
+│   ├───url-parse
+│   │   └───dist
+│   ├───util-deprecate
+│   ├───uuid
+│   │   └───dist
+│   │       ├───bin
+│   │       ├───esm-browser
+│   │       ├───esm-node
+│   │       └───umd
+│   ├───vary
+│   ├───verror
+│   │   ├───lib
+│   │   └───node_modules
+│   │       └───core-util-is
+│   │           └───lib
+│   ├───web-streams-polyfill
+│   │   ├───dist
+│   │   │   └───types
+│   │   │       └───ts3.6
+│   │   ├───es2018
+│   │   ├───es6
+│   │   └───ponyfill
+│   │       ├───es2018
+│   │       └───es6
+│   ├───which-boxed-primitive
+│   │   ├───.github
+│   │   └───test
+│   ├───which-builtin-type
+│   │   ├───node_modules
+│   │   │   └───isarray
+│   │   └───test
+│   ├───which-collection
+│   │   ├───.github
+│   │   └───test
+│   ├───which-typed-array
+│   │   ├───.github
+│   │   └───test
+│   ├───wrappy
+│   └───ws
+│       └───lib
+├───Nox_share
+│   ├───AppShare
+│   ├───Download
+│   └───ImageShare
+├───OneDrive
+│   └───nexora
+├───Pictures
+│   └───Screenshots
+│       └───auoto bot python
+├───Saved Games
+├───Searches
+├───source
+│   └───repos
+├───Unity user templates
+├───Videos
+│   ├───.gallery
+│   │   ├───8df17b75-7df3-4b6a-ba29-4f784620379a
+│   │   ├───9247302e-ccb2-4175-a576-02e2fa703764
+│   │   ├───9af0bc97-5fbc-48d3-9687-eadedc9cf639
+│   │   ├───c2901f2d-a568-4805-ad73-c34bb69b9496
+│   │   └───d27acbb2-b862-47e6-8b6d-4ba6394aeac2
+│   ├───AnyDesk
+│   │   └───screen recordings
+│   ├───CacheClip
+│   │   ├───8df17b75-7df3-4b6a-ba29-4f784620379a
+│   │   │   └───audio
+│   │   ├───9af0bc97-5fbc-48d3-9687-eadedc9cf639
+│   │   │   └───audio
+│   │   ├───audio
+│   │   │   ├───C_
+│   │   │   │   └───Users
+│   │   │   │       └───deii.DESKTOP-22QVD8H
+│   │   │   │           └───Downloads
+│   │   │   ├───D_
+│   │   │   │   └───nia
+│   │   │   └───fairlightProfiles
+│   │   │       ├───4
+│   │   │       ├───9
+│   │   │       ├───a
+│   │   │       └───d
+│   │   ├───c2901f2d-a568-4805-ad73-c34bb69b9496
+│   │   │   └───audio
+│   │   └───d27acbb2-b862-47e6-8b6d-4ba6394aeac2
+│   │       └───audio
+│   ├───Captures
+│   ├───eeeccv
+│   ├───Resolve Project Backups
+│   │   └───c2901f2d-a568-4805-ad73-c34bb69b9496
+│   │       └───72c70884-523a-49c9-9d0c-a3ef76245e8d
+│   └───Screen Recordings
+├───VirtualBox VMs
+│   └───New_
+└───vmlogs

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+body {
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    touch-action: pan-y;
+}
+
+/* Normal state - just dark background */
+#normalScreen {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Photo overlay */
+#photoOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+    touch-action: none;
+    pointer-events: auto;
+}
+
+#photoOverlay img {
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(255,255,255,0.1);
+    pointer-events: none;
+    -webkit-user-drag: none;
+    user-drag: none;
+}
+
+/* Hidden password input */
+#hiddenInput {
+    position: fixed;
+    bottom: -100px;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Password prompt overlay */
+#passwordPrompt {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10000;
+    touch-action: none;
+}
+
+#passwordPrompt input {
+    width: 200px;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background: #111;
+    color: #fff;
+    outline: none;
+}
+
+#passwordPrompt button {
+    margin-top: 15px;
+    padding: 10px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #e74c3c;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Lock icon */
+.lock-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #e74c3c;
+}
+
+/* Sinhala text */
+.sin-text {
+    color: #fff;
+    font-size: 14px;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+
+<!-- Normal Screen -->
+<div id="normalScreen"></div>
+
+<!-- Photo Overlay (shows the image) -->
+<div id="photoOverlay">
+    <img src="https://i.pinimg.com/236x/6c/ed/a1/6ceda15eca63c46f9ff0f41fcf68061e.jpg" draggable="false">
+</div>
+
+<!-- Password Prompt -->
+<div id="passwordPrompt">
+    <div class="lock-icon">🔒</div>
+    <div style="color:#fff; margin-bottom:15px; font-size:16px;">මුරපදය ඇතුළත් කරන්න</div>
+    <input type="password" id="passInput" maxlength="4" placeholder="****" inputmode="numeric">
+    <button onclick="checkPassword()">තහවුරු කරන්න</button>
+    <div style="margin-top:20px; color:#555; font-size:12px;">Back බොත්තමෙන් වෙන්නේ නෑ ✌️</div>
+</div>
+
+<script>
+// ===== STATE =====
+let photoVisible = false;
+let passwordMode = false;
+let autoTimer = null;
+
+// ===== ELEMENTS =====
+const overlay = document.getElementById('photoOverlay');
+const promptDiv = document.getElementById('passwordPrompt');
+const passInput = document.getElementById('passInput');
+
+// ===== PREVENT ALL BACK / CLOSE ACTIONS ON OVERLAY =====
+function preventAll(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    return false;
+}
+
+// Block all touch/click events on overlay
+overlay.addEventListener('touchstart', preventAll, {passive: false});
+overlay.addEventListener('touchend', preventAll, {passive: false});
+overlay.addEventListener('touchmove', preventAll, {passive: false});
+overlay.addEventListener('click', preventAll, {passive: false});
+overlay.addEventListener('contextmenu', preventAll, {passive: false});
+
+// Block all events on password prompt too
+promptDiv.addEventListener('touchstart', preventAll, {passive: false});
+promptDiv.addEventListener('touchend', preventAll, {passive: false});
+promptDiv.addEventListener('click', preventAll, {passive: false});
+
+// ===== BLOCK BACK BUTTON (popstate) =====
+window.addEventListener('popstate', function(e) {
+    if (photoVisible || passwordMode) {
+        e.preventDefault();
+        // Push history again immediately
+        history.pushState(null, null, window.location.href);
+        return false;
+    }
+});
+// Push initial history state
+history.pushState(null, null, window.location.href);
+
+// Also block hardware back via touch gestures (additional)
+document.addEventListener('gesturestart', function(e) {
+    if (photoVisible || passwordMode) e.preventDefault();
+});
+
+// ===== SHOW PHOTO =====
+function showPhoto() {
+    photoVisible = true;
+    overlay.style.display = 'flex';
+    
+    // Block history back
+    history.pushState(null, null, window.location.href);
+    
+    // Start 20-second auto-remove timer
+    if (autoTimer) clearTimeout(autoTimer);
+    autoTimer = setTimeout(function() {
+        // After 20 seconds, password mode activates
+        if (photoVisible) {
+            showPasswordPrompt();
+        }
+    }, 20000); // 20 seconds
+    
+    // Try to make phone ignore back button
+    disableBackDebug();
+}
+
+// ===== SHOW PASSWORD PROMPT (instead of removing photo) =====
+function showPasswordPrompt() {
+    passwordMode = true;
+    if (autoTimer) clearTimeout(autoTimer);
+    promptDiv.style.display = 'flex';
+    setTimeout(function() {
+        passInput.focus();
+    }, 300);
+}
+
+// ===== CHECK PASSWORD =====
+function checkPassword() {
+    const entered = passInput.value;
+    if (entered === '2323') {
+        // CORRECT PASSWORD - remove photo and go back to normal
+        passwordMode = false;
+        photoVisible = false;
+        promptDiv.style.display = 'none';
+        overlay.style.display = 'none';
+        passInput.value = '';
+        if (autoTimer) clearTimeout(autoTimer);
+        // Restore history
+        window.removeEventListener('popstate', handlePopState);
+    } else {
+        // Wrong password - shake and clear
+        passInput.style.border = '2px solid #e74c3c';
+        passInput.value = '';
+        passInput.placeholder = 'වැරදියි!';
+        setTimeout(function() {
+            passInput.style.border = '2px solid #333';
+            passInput.placeholder = '****';
+        }, 1000);
+    }
+}
+
+// Enter key support
+passInput.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+        checkPassword();
+    }
+});
+
+// ===== DEBUG METHOD: Try to block back button via multiple approaches =====
+function disableBackDebug() {
+    // Remove popstate listener and re-add aggressive one
+    window.removeEventListener('popstate', handlePopState);
+    window.addEventListener('popstate', handlePopState);
+}
+
+function handlePopState(e) {
+    if (photoVisible || passwordMode) {
+        history.pushState(null, null, window.location.href);
+        e.preventDefault();
+        return false;
+    }
+}
+
+// ===== FUNCTION TO TRIGGER FROM WHATSAPP LINK =====
+// In WhatsApp, send this link format:
+// Open this in mobile browser. Photo will appear.
+// After 20 seconds -> password required.
+// Back button / close gestures: COMPLETELY BLOCKED.
+// Only password "2323" removes the photo.
+
+// Immediately show photo when page loads (for direct link usage)
+window.addEventListener('load', function() {
+    // Small delay to ensure everything loaded
+    setTimeout(function() {
+        showPhoto();
+    }, 500);
+});
+
+// ===== EXTRA: Prevent minimizing/switching detection =====
+document.addEventListener('visibilitychange', function() {
+    // Do nothing - photo stays even if they switch apps
+});
+
+// ===== PREVENT SCREENSHOT (approximation) =====
+// Note: Cannot fully prevent screenshots on mobile browsers
+// But we can try CSS
+</script>
+
+</body>
+</html>
